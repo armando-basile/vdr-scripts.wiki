@@ -6,3 +6,4 @@ to get and execute script could use
 # ./install_plugins.sh
 ```
 
+This script copy all builded plugins libraries into lib folder renaming files with .<vdr version> suffix. Also copy all themes, icons and config files into VDR config file system (/etc/vdr and /usr/local/share/vdr).
